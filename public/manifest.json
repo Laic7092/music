@@ -1,0 +1,16 @@
+{
+  "name": "Music Player",
+  "short_name": "Music",
+  "description": "Web music player with online and offline support",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0d0f",
+  "theme_color": "#a78bfa",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
